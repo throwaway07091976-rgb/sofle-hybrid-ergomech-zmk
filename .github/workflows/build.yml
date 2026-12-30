@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - master
-      - sofle_hybrid_rgb_rev5
+      - rev61
   workflow_dispatch:
 
 permissions:
